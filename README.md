@@ -6,18 +6,13 @@
 
 Building **agentic workflows** and **intelligent automation systems** with AI.
 
-### Active Projects
+### Personal Projects
 
-🤖 **[Mája Czech Teacher Bot](https://t.me/majacz_bot)** — AI-powered voice conversation bot for learning Czech  
+🤖 **[Mája Czech Teacher Bot](https://t.me/majacz_bot)**: AI-powered voice conversation bot for learning Czech  
 - Real-time speech practice with native-like responses  
-- 8 role-play scenarios (pub, doctor, interview, landlord...)  
+- 15 role-play scenarios (pub, doctor, interview, landlord...)  
 - Adaptive difficulty based on user level  
-- Built with Claude Sonnet 4.5, OpenAI Whisper, ElevenLabs TTS
-
-📱 **SlovUp** — Mobile app for Czech vocabulary learning  
-- 16,000+ word pairs across Czech/English/Russian/Ukrainian  
-- Topic-based discovery + spaced repetition  
-- React Native + .NET Core backend
+- Built with Anthropic Claude, OpenAI and ElevenLabs (speech-to-text and text-to-speech)
 
 ## 🔧 Tech Stack
 
