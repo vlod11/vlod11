@@ -4,7 +4,7 @@
 
 ## 🚀 Current Focus
 
-Building **agentic workflows** and **intelligent automation systems** with AI. Moving from corporate development toward entrepreneurship through parallel product bets.
+Building **agentic workflows** and **intelligent automation systems** with AI.
 
 ### Active Projects
 
@@ -18,11 +18,6 @@ Building **agentic workflows** and **intelligent automation systems** with AI. M
 - 16,000+ word pairs across Czech/English/Russian/Ukrainian  
 - Topic-based discovery + spaced repetition  
 - React Native + .NET Core backend
-
-🛠️ **OpenClaw Setup Services** — Managed AI agent deployment  
-- Full-stack agentic system installation  
-- Multi-channel integration (Telegram, WhatsApp, Discord)  
-- Custom workflow automation
 
 ## 🔧 Tech Stack
 
