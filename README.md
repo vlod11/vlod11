@@ -8,7 +8,7 @@ I work as a contractor for [eschbach](https://eschbach.com) on software for manu
 
 - **[Learning from Agent History](https://github.com/vlod11/learning-from-agent-history)**: an agent skill that reads your Claude Code, Codex and Antigravity sessions, finds the work you keep repeating, and turns it into tested scripts, rules and skills. Nothing is installed until you approve it.
 - **[Mája](https://ahojmaja.com)**: speaking practice for people learning Czech, in Telegram and on the web, by voice or text. TypeScript and React, several model providers, an eval suite for answer quality, payments through Stripe and Telegram Stars.
-- **[tg-digest](https://github.com/vlod11/tg-digest)**: a command-line tool that sums up your Telegram channels with an LLM.
+- **[Telegram Channel Digest](https://github.com/vlod11/telegram-channel-digest)**: a command-line tool that sums up your Telegram channels with an LLM.
 
 ## Stack
 
